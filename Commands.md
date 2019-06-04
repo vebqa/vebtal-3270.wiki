@@ -2,7 +2,7 @@
 
 | command         | target                            |value                          | description                  | 
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
-| Open            | host=..;port=..;type=[opt];model=[opt];charset=[opt];debug=[true|false] | | open a telnet connection with the given options |
+| Open            | host=..;port=..;type=[opt];model=[opt];charset=[opt];debug=[true^false] | | open a telnet connection with the given options |
 | KeyPress        |                                   | [key]                         | send a keypress signal       |
 | _KeyPressAndWait_ (*) | timeout=n                         | [key]                         | send a keypress signal and wait for the screen being refreshed, specify the time to wait with the (optional) timeout property |
 | _Pause_ (*)          | time in miliseconds               |                               | wait for some time...        |
