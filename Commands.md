@@ -6,7 +6,8 @@
 | KeyPress        |                                   | [key]                         | send a keypress signal       |
 | _KeyPressAndWait_ (*) | timeout=n                         | [key]                         | send a keypress signal and wait for the screen being refreshed, specify the time to wait with the (optional) timeout property |
 | _Pause_ (*)          | time in miliseconds               |                               | wait for some time...        |
-| StoreText       | row=x;col=y                       | name of variable to store in  | get some text from the screen|
+| storeText       | label=text                   | name of variable to store in  | get some text from the screen|
+| storeText       | row=x;col=y;length=n                   | name of variable to store in  | get some text from the screen|
 | Type            | id=n                              | value                         | type a value into the screenfield with the given number |
 | _TypePassword_ (*)    | id=n                              | value                         | type a password into the screenfield with the given number and mask the log output ||
 | _VerifyAttribute_ (*) | text=string                       | xnn                           | verify the attribute of an textfield, identified by the given text |
